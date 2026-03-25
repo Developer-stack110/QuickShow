@@ -1,0 +1,1729 @@
+{
+  
+  "name": "client",
+  
+  "version": "1.0.0",
+  
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  
+  "main": "eslint.config.js",
+  
+  "dependencies": {
+  
+    
+  "@clerk/clerk-react": "^5.61.2",
+  
+    
+  "@clerk/nextjs": "^6.38.3",
+  
+    
+  "@tailwindcss/vite": "^4.2.1",
+  
+    
+  "acorn": "^8.16.0",
+  
+    
+  "acorn-jsx": "^5.3.2",
+  
+    
+  "ajv": "^6.14.0",
+  
+    
+  "align-text": "^0.1.4",
+  
+    
+  "ansi-bgblack": "^0.1.1",
+  
+    
+  "ansi-bgblue": "^0.1.1",
+  
+    
+  "ansi-bgcyan": "^0.1.1",
+  
+    
+  "ansi-bggreen": "^0.1.1",
+  
+    
+  "ansi-bgmagenta": "^0.1.1",
+  
+    
+  "ansi-bgred": "^0.1.1",
+  
+    
+  "ansi-bgwhite": "^0.1.1",
+  
+    
+  "ansi-bgyellow": "^0.1.1",
+  
+    
+  "ansi-black": "^0.1.1",
+  
+    
+  "ansi-blue": "^0.1.1",
+  
+    
+  "ansi-bold": "^0.1.1",
+  
+    
+  "ansi-colors": "^0.2.0",
+  
+    
+  "ansi-cyan": "^0.1.1",
+  
+    
+  "ansi-dim": "^0.1.1",
+  
+    
+  "ansi-escapes": "^1.4.0",
+  
+    
+  "ansi-gray": "^0.1.1",
+  
+    
+  "ansi-green": "^0.1.1",
+  
+    
+  "ansi-grey": "^0.1.1",
+  
+    
+  "ansi-hidden": "^0.1.1",
+  
+    
+  "ansi-inverse": "^0.1.1",
+  
+    
+  "ansi-italic": "^0.1.1",
+  
+    
+  "ansi-magenta": "^0.1.1",
+  
+    
+  "ansi-red": "^0.1.1",
+  
+    
+  "ansi-regex": "^2.1.1",
+  
+    
+  "ansi-reset": "^0.1.1",
+  
+    
+  "ansi-strikethrough": "^0.1.1",
+  
+    
+  "ansi-styles": "^4.3.0",
+  
+    
+  "ansi-underline": "^0.1.1",
+  
+    
+  "ansi-white": "^0.1.1",
+  
+    
+  "ansi-wrap": "^0.1.0",
+  
+    
+  "ansi-yellow": "^0.1.1",
+  
+    
+  "argparse": "^2.0.1",
+  
+    
+  "arr-diff": "^2.0.0",
+  
+    
+  "arr-flatten": "^1.1.0",
+  
+    
+  "arr-map": "^2.0.2",
+  
+    
+  "arr-pluck": "^0.1.0",
+  
+    
+  "arr-union": "^3.1.0",
+  
+    
+  "array-sort": "^0.1.4",
+  
+    
+  "array-unique": "^0.2.1",
+  
+    
+  "arrayify-compact": "^0.2.0",
+  
+    
+  "assemble-core": "^0.13.0",
+  
+    
+  "assemble-fs": "^2.0.1",
+  
+    
+  "assemble-handle": "^0.1.4",
+  
+    
+  "assemble-loader": "^0.6.1",
+  
+    
+  "assemble-render-file": "^0.7.2",
+  
+    
+  "assemble-streams": "^0.5.0",
+  
+    
+  "assign-deep": "^0.4.8",
+  
+    
+  "assign-symbols": "^0.1.1",
+  
+    
+  "async": "^1.5.2",
+  
+    
+  "async-array-reduce": "^0.2.1",
+  
+    
+  "async-done": "^1.3.2",
+  
+    
+  "async-each": "^1.0.6",
+  
+    
+  "async-each-series": "^1.1.0",
+  
+    
+  "async-helpers": "^0.3.17",
+  
+    
+  "async-settle": "^0.2.1",
+  
+    
+  "bach": "^0.5.0",
+  
+    
+  "balanced-match": "^1.0.2",
+  
+    
+  "base": "^0.11.2",
+  
+    
+  "base-argv": "^0.4.5",
+  
+    
+  "base-cli": "^0.4.22",
+  
+    
+  "base-cli-process": "^0.1.19",
+  
+    
+  "base-cli-schema": "^0.1.19",
+  
+    
+  "base-compose": "^0.2.1",
+  
+    
+  "base-config": "^0.5.2",
+  
+    
+  "base-config-process": "^0.1.9",
+  
+    
+  "base-config-schema": "^0.1.24",
+  
+    
+  "base-cwd": "^0.3.4",
+  
+    
+  "base-data": "^0.6.2",
+  
+    
+  "base-engines": "^0.2.1",
+  
+    
+  "base-env": "^0.3.1",
+  
+    
+  "base-generators": "^0.1.19",
+  
+    
+  "base-helpers": "^0.1.1",
+  
+    
+  "base-namespace": "^0.2.0",
+  
+    
+  "base-option": "^0.8.4",
+  
+    
+  "base-pkg": "^0.2.5",
+  
+    
+  "base-plugins": "^0.4.13",
+  
+    
+  "base-questions": "^0.5.6",
+  
+    
+  "base-routes": "^0.2.2",
+  
+    
+  "base-runtimes": "^0.1.11",
+  
+    
+  "base-store": "^0.3.6",
+  
+    
+  "base-task": "^3.0.0",
+  
+    
+  "baseline-browser-mapping": "^2.10.0",
+  
+    
+  "bcp-47": "^2.1.0",
+  
+    
+  "bcp-47-match": "^2.0.3",
+  
+    
+  "bcp-47-normalize": "^2.3.0",
+  
+    
+  "brace-expansion": "^1.1.12",
+  
+    
+  "braces": "^1.8.5",
+  
+    
+  "browserslist": "^4.28.1",
+  
+    
+  "cache-base": "^1.0.1",
+  
+    
+  "call-bind-apply-helpers": "^1.0.2",
+  
+    
+  "call-bound": "^1.0.4",
+  
+    
+  "callsites": "^3.1.0",
+  
+    
+  "camel-case": "^3.0.0",
+  
+    
+  "camelcase": "^3.0.0",
+  
+    
+  "caniuse-lite": "^1.0.30001770",
+  
+    
+  "castable-video": "^1.1.11",
+  
+    
+  "ce-la-react": "^0.3.2",
+  
+    
+  "chalk": "^4.1.2",
+  
+    
+  "class-utils": "^0.3.6",
+  
+    
+  "cli-cursor": "^1.0.2",
+  
+    
+  "cli-width": "^1.1.1",
+  
+    
+  "clone": "^1.0.4",
+  
+    
+  "clone-buffer": "^1.0.0",
+  
+    
+  "clone-deep": "^0.2.4",
+  
+    
+  "clone-stats": "^0.0.1",
+  
+    
+  "cloneable-readable": "^1.1.3",
+  
+    
+  "cloudflare-video-element": "^1.3.5",
+  
+    
+  "co": "^4.6.0",
+  
+    
+  "code-point-at": "^1.1.0",
+  
+    
+  "codem-isoboxer": "^0.3.10",
+  
+    
+  "collection-visit": "^1.0.0",
+  
+    
+  "color-convert": "^2.0.1",
+  
+    
+  "color-name": "^1.1.4",
+  
+    
+  "common-config": "^0.1.1",
+  
+    
+  "component-emitter": "^1.3.1",
+  
+    
+  "composer": "^4.1.0",
+  
+    
+  "concat-map": "^0.0.1",
+  
+    
+  "contains-path": "^0.1.0",
+  
+    
+  "convert-source-map": "^2.0.0",
+  
+    
+  "cookie": "^1.1.1",
+  
+    
+  "copy-descriptor": "^0.1.1",
+  
+    
+  "copy-task": "^0.1.0",
+  
+    
+  "core-util-is": "^1.0.3",
+  
+    
+  "cross-spawn": "^7.0.6",
+  
+    
+  "csstype": "^3.2.3",
+  
+    
+  "custom-media-element": "^1.4.5",
+  
+    
+  "cwd": "^0.9.1",
+  
+    
+  "dash-video-element": "^0.3.1",
+  
+    
+  "dashjs": "^5.1.1",
+  
+    
+  "data-store": "^4.0.3",
+  
+    
+  "debug": "^4.4.3",
+  
+    
+  "deep-bind": "^0.3.0",
+  
+    
+  "deep-is": "^0.1.4",
+  
+    
+  "default-compare": "^1.0.0",
+  
+    
+  "defaults-deep": "^0.2.4",
+  
+    
+  "define-property": "^0.2.5",
+  
+    
+  "delimiter-regex": "^2.0.0",
+  
+    
+  "dequal": "^2.0.3",
+  
+    
+  "detect-libc": "^2.1.2",
+  
+    
+  "dunder-proto": "^1.0.1",
+  
+    
+  "duplexer": "^0.1.2",
+  
+    
+  "duplexify": "^3.7.1",
+  
+    
+  "electron-to-chromium": "^1.5.302",
+  
+    
+  "empty-dir": "^0.2.1",
+  
+    
+  "en-route": "^0.7.5",
+  
+    
+  "end-of-stream": "^1.4.5",
+  
+    
+  "engine": "^1.0.0",
+  
+    
+  "engine-base": "^1.0.0",
+  
+    
+  "engine-cache": "^0.19.4",
+  
+    
+  "engine-utils": "^0.1.1",
+  
+    
+  "enhanced-resolve": "^5.19.0",
+  
+    
+  "error-symbol": "^0.1.0",
+  
+    
+  "es-define-property": "^1.0.1",
+  
+    
+  "es-errors": "^1.3.0",
+  
+    
+  "es-object-atoms": "^1.1.1",
+  
+    
+  "esbuild": "^0.27.3",
+  
+    
+  "escalade": "^3.2.0",
+  
+    
+  "escape-string-regexp": "^4.0.0",
+  
+    
+  "eslint": "^9.39.3",
+  
+    
+  "eslint-plugin-react-hooks": "^7.0.1",
+  
+    
+  "eslint-plugin-react-refresh": "^0.4.26",
+  
+    
+  "eslint-scope": "^8.4.0",
+  
+    
+  "eslint-visitor-keys": "^4.2.1",
+  
+    
+  "espree": "^10.4.0",
+  
+    
+  "esprima": "^4.0.1",
+  
+    
+  "esquery": "^1.7.0",
+  
+    
+  "esrecurse": "^4.3.0",
+  
+    
+  "estraverse": "^5.3.0",
+  
+    
+  "esutils": "^2.0.3",
+  
+    
+  "exit-hook": "^1.1.1",
+  
+    
+  "expand-args": "^0.4.3",
+  
+    
+  "expand-brackets": "^0.1.5",
+  
+    
+  "expand-object": "^0.4.2",
+  
+    
+  "expand-pkg": "^0.1.8",
+  
+    
+  "expand-range": "^1.8.2",
+  
+    
+  "expand-tilde": "^1.2.2",
+  
+    
+  "export-files": "^2.1.1",
+  
+    
+  "extend": "^3.0.2",
+  
+    
+  "extend-shallow": "^2.0.1",
+  
+    
+  "extglob": "^0.3.2",
+  
+    
+  "falsey": "^0.3.2",
+  
+    
+  "fast-deep-equal": "^3.1.3",
+  
+    
+  "fast-json-stable-stringify": "^2.1.0",
+  
+    
+  "fast-levenshtein": "^2.0.6",
+  
+    
+  "fdir": "^6.5.0",
+  
+    
+  "figures": "^1.7.0",
+  
+    
+  "file-contents": "^0.2.4",
+  
+    
+  "file-entry-cache": "^8.0.0",
+  
+    
+  "file-is-binary": "^1.0.0",
+  
+    
+  "file-name": "^0.1.0",
+  
+    
+  "file-stat": "^0.1.3",
+  
+    
+  "filename-regex": "^2.0.1",
+  
+    
+  "fill-range": "^2.2.4",
+  
+    
+  "find-file-up": "^0.1.3",
+  
+    
+  "find-pkg": "^0.1.2",
+  
+    
+  "find-up": "^5.0.0",
+  
+    
+  "first-chunk-stream": "^1.0.0",
+  
+    
+  "flat-cache": "^4.0.1",
+  
+    
+  "flatted": "^3.3.3",
+  
+    
+  "for-in": "^1.0.2",
+  
+    
+  "for-own": "^0.1.5",
+  
+    
+  "fs-exists-sync": "^0.1.0",
+  
+    
+  "fs.realpath": "^1.0.0",
+  
+    
+  "function-bind": "^1.1.2",
+  
+    
+  "gensync": "^1.0.0-beta.2",
+  
+    
+  "get-intrinsic": "^1.3.0",
+  
+    
+  "get-proto": "^1.0.1",
+  
+    
+  "get-stdin": "^5.0.1",
+  
+    
+  "get-value": "^2.0.6",
+  
+    
+  "get-view": "^2.0.0",
+  
+    
+  "git-config-path": "^1.0.1",
+  
+    
+  "git-repo-name": "^0.6.0",
+  
+    
+  "glob": "^7.2.3",
+  
+    
+  "glob-base": "^0.3.0",
+  
+    
+  "glob-parent": "^6.0.2",
+  
+    
+  "glob-stream": "^8.0.3",
+  
+    
+  "glob-to-regexp": "^0.4.1",
+  
+    
+  "global-modules": "^0.2.3",
+  
+    
+  "global-prefix": "^0.1.5",
+  
+    
+  "globals": "^16.5.0",
+  
+    
+  "goober": "^2.1.18",
+  
+    
+  "gopd": "^1.2.0",
+  
+    
+  "graceful-fs": "^4.2.11",
+  
+    
+  "gray-matter": "^3.1.1",
+  
+    
+  "group-array": "^0.3.4",
+  
+    
+  "gulp-choose-files": "^2.0.0",
+  
+    
+  "gulp-sourcemaps": "^1.6.0",
+  
+    
+  "has-ansi": "^2.0.0",
+  
+    
+  "has-flag": "^4.0.0",
+  
+    
+  "has-glob": "^0.1.1",
+  
+    
+  "has-own-deep": "^0.1.4",
+  
+    
+  "has-symbols": "^1.1.0",
+  
+    
+  "has-tostringtag": "^1.0.2",
+  
+    
+  "has-value": "^0.3.1",
+  
+    
+  "has-values": "^0.1.4",
+  
+    
+  "hasown": "^2.0.2",
+  
+    
+  "helper-cache": "^0.7.2",
+  
+    
+  "hermes-estree": "^0.25.1",
+  
+    
+  "hermes-parser": "^0.25.1",
+  
+    
+  "hls-video-element": "^1.5.10",
+  
+    
+  "hls.js": "^1.6.15",
+  
+    
+  "homedir-polyfill": "^1.0.3",
+  
+    
+  "html-entities": "^2.6.0",
+  
+    
+  "ignore": "^5.3.2",
+  
+    
+  "immediate": "^3.0.6",
+  
+    
+  "import-fresh": "^3.3.1",
+  
+    
+  "imsc": "^1.1.5",
+  
+    
+  "imurmurhash": "^0.1.4",
+  
+    
+  "inflection": "^1.13.4",
+  
+    
+  "inflight": "^1.0.6",
+  
+    
+  "info-symbol": "^0.1.0",
+  
+    
+  "inherits": "^2.0.4",
+  
+    
+  "ini": "^1.3.8",
+  
+    
+  "inquirer2": "^0.1.1",
+  
+    
+  "is-absolute": "^0.2.6",
+  
+    
+  "is-accessor-descriptor": "^1.0.1",
+  
+    
+  "is-alphabetical": "^2.0.1",
+  
+    
+  "is-alphanumerical": "^2.0.1",
+  
+    
+  "is-answer": "^0.1.1",
+  
+    
+  "is-arguments": "^1.2.0",
+  
+    
+  "is-binary-buffer": "^1.0.0",
+  
+    
+  "is-buffer": "^1.1.6",
+  
+    
+  "is-core-module": "^2.16.1",
+  
+    
+  "is-data-descriptor": "^1.0.1",
+  
+    
+  "is-date-object": "^1.1.0",
+  
+    
+  "is-decimal": "^2.0.1",
+  
+    
+  "is-descriptor": "^0.1.7",
+  
+    
+  "is-dotfile": "^1.0.3",
+  
+    
+  "is-equal-shallow": "^0.1.3",
+  
+    
+  "is-extendable": "^0.1.1",
+  
+    
+  "is-extglob": "^2.1.1",
+  
+    
+  "is-fullwidth-code-point": "^1.0.0",
+  
+    
+  "is-generator": "^1.0.3",
+  
+    
+  "is-glob": "^4.0.3",
+  
+    
+  "is-number": "^2.1.0",
+  
+    
+  "is-plain-object": "^2.0.4",
+  
+    
+  "is-posix-bracket": "^0.1.1",
+  
+    
+  "is-primitive": "^2.0.0",
+  
+    
+  "is-registered": "^0.1.5",
+  
+    
+  "is-relative": "^0.2.1",
+  
+    
+  "is-stream": "^1.1.0",
+  
+    
+  "is-unc-path": "^0.1.2",
+  
+    
+  "is-utf8": "^0.2.1",
+  
+    
+  "is-valid-app": "^0.2.1",
+  
+    
+  "is-valid-glob": "^0.3.0",
+  
+    
+  "is-valid-instance": "^0.1.0",
+  
+    
+  "is-whitespace": "^0.3.0",
+  
+    
+  "is-windows": "^0.2.0",
+  
+    
+  "isarray": "^1.0.0",
+  
+    
+  "isexe": "^2.0.0",
+  
+    
+  "isobject": "^2.1.0",
+  
+    
+  "jiti": "^2.6.1",
+  
+    
+  "js-cookie": "^3.0.5",
+  
+    
+  "js-tokens": "^4.0.0",
+  
+    
+  "js-yaml": "^4.1.1",
+  
+    
+  "jsesc": "^3.1.0",
+  
+    
+  "json-buffer": "^3.0.1",
+  
+    
+  "json-schema-traverse": "^0.4.1",
+  
+    
+  "json-stable-stringify-without-jsonify": "^1.0.1",
+  
+    
+  "json5": "^2.2.3",
+  
+    
+  "keyv": "^4.5.4",
+  
+    
+  "kind-of": "^3.2.2",
+  
+    
+  "layouts": "^0.11.0",
+  
+    
+  "lazy-cache": "^2.0.2",
+  
+    
+  "lazystream": "^1.0.1",
+  
+    
+  "levn": "^0.4.1",
+  
+    
+  "lie": "^3.1.1",
+  
+    
+  "lightningcss": "^1.31.1",
+  
+    
+  "lightningcss-win32-x64-msvc": "^1.31.1",
+  
+    
+  "load-helpers": "^0.2.11",
+  
+    
+  "load-pkg": "^3.0.1",
+  
+    
+  "load-templates": "^0.11.4",
+  
+    
+  "localforage": "^1.10.0",
+  
+    
+  "locate-path": "^6.0.0",
+  
+    
+  "lodash._arrayfilter": "^3.0.0",
+  
+    
+  "lodash._basecallback": "^3.3.1",
+  
+    
+  "lodash._baseeach": "^3.0.4",
+  
+    
+  "lodash._basefilter": "^3.0.0",
+  
+    
+  "lodash._baseisequal": "^3.0.7",
+  
+    
+  "lodash._baseismatch": "^3.1.3",
+  
+    
+  "lodash._basematches": "^3.2.0",
+  
+    
+  "lodash._bindcallback": "^3.0.1",
+  
+    
+  "lodash._createwrapper": "^3.2.0",
+  
+    
+  "lodash._getnative": "^3.9.1",
+  
+    
+  "lodash._replaceholders": "^3.0.0",
+  
+    
+  "lodash._root": "^3.0.1",
+  
+    
+  "lodash.assign": "^4.2.0",
+  
+    
+  "lodash.bind": "^3.1.0",
+  
+    
+  "lodash.filter": "^4.6.0",
+  
+    
+  "lodash.flatten": "^4.4.0",
+  
+    
+  "lodash.foreach": "^4.5.0",
+  
+    
+  "lodash.initial": "^4.1.1",
+  
+    
+  "lodash.isarguments": "^3.1.0",
+  
+    
+  "lodash.isarray": "^3.0.4",
+  
+    
+  "lodash.isequal": "^4.5.0",
+  
+    
+  "lodash.istypedarray": "^3.0.6",
+  
+    
+  "lodash.keys": "^3.1.2",
+  
+    
+  "lodash.last": "^3.0.0",
+  
+    
+  "lodash.map": "^4.6.0",
+  
+    
+  "lodash.merge": "^4.6.2",
+  
+    
+  "lodash.pairs": "^3.0.1",
+  
+    
+  "lodash.restparam": "^3.6.1",
+  
+    
+  "lodash.where": "^3.1.0",
+  
+    
+  "log-ok": "^0.1.1",
+  
+    
+  "log-utils": "^0.2.1",
+  
+    
+  "longest": "^1.0.1",
+  
+    
+  "loose-envify": "^1.4.0",
+  
+    
+  "lower-case": "^1.1.4",
+  
+    
+  "lru-cache": "^5.1.1",
+  
+    
+  "lucide-react": "^0.575.0",
+  
+    
+  "magic-string": "^0.30.21",
+  
+    
+  "make-iterator": "^1.0.1",
+  
+    
+  "map-config": "^0.5.0",
+  
+    
+  "map-schema": "^0.2.4",
+  
+    
+  "map-visit": "^1.0.0",
+  
+    
+  "match-file": "^0.1.0",
+  
+    
+  "matched": "^0.4.4",
+  
+    
+  "math-intrinsics": "^1.1.0",
+  
+    
+  "math-random": "^1.0.4",
+  
+    
+  "media-chrome": "^4.17.2",
+  
+    
+  "media-played-ranges-mixin": "^0.1.0",
+  
+    
+  "media-tracks": "^0.3.4",
+  
+    
+  "merge-deep": "^3.0.3",
+  
+    
+  "merge-stream": "^0.1.8",
+  
+    
+  "merge-value": "^1.0.0",
+  
+    
+  "micromatch": "^2.3.11",
+  
+    
+  "minimatch": "^3.1.4",
+  
+    
+  "minimist": "^1.2.8",
+  
+    
+  "mixin-deep": "^1.3.2",
+  
+    
+  "mixin-object": "^2.0.1",
+  
+    
+  "mkdirp": "^0.5.6",
+  
+    
+  "ms": "^2.1.3",
+  
+    
+  "mute-stream": "^0.0.5",
+  
+    
+  "mux-embed": "^5.16.1",
+  
+    
+  "nanoid": "^3.3.11",
+  
+    
+  "nanoseconds": "^0.1.0",
+  
+    
+  "native-promise-only": "^0.8.1",
+  
+    
+  "natural-compare": "^1.4.0",
+  
+    
+  "next-tick": "^0.2.2",
+  
+    
+  "no-case": "^2.3.2",
+  
+    
+  "node-releases": "^2.0.27",
+  
+    
+  "noncharacters": "^1.1.0",
+  
+    
+  "normalize-path": "^2.1.1",
+  
+    
+  "normalize-pkg": "^0.3.2",
+  
+    
+  "now-and-later": "^0.0.6",
+  
+    
+  "number-is-nan": "^1.0.1",
+  
+    
+  "object-assign": "^4.1.1",
+  
+    
+  "object-copy": "^0.1.0",
+  
+    
+  "object-visit": "^1.0.1",
+  
+    
+  "object.omit": "^2.0.1",
+  
+    
+  "object.pick": "^1.3.0",
+  
+    
+  "omit-empty": "^0.4.1",
+  
+    
+  "once": "^1.4.0",
+  
+    
+  "onetime": "^1.1.0",
+  
+    
+  "option-cache": "^3.5.0",
+  
+    
+  "optionator": "^0.9.4",
+  
+    
+  "ordered-read-streams": "^0.3.0",
+  
+    
+  "os-homedir": "^1.0.2",
+  
+    
+  "p-limit": "^3.1.0",
+  
+    
+  "p-locate": "^5.0.0",
+  
+    
+  "pad-right": "^0.2.2",
+  
+    
+  "paginationator": "^0.1.4",
+  
+    
+  "parent-module": "^1.0.1",
+  
+    
+  "parse-author": "^1.0.0",
+  
+    
+  "parse-git-config": "^1.1.1",
+  
+    
+  "parse-github-url": "^0.3.2",
+  
+    
+  "parse-glob": "^3.0.4",
+  
+    
+  "parse-passwd": "^1.0.0",
+  
+    
+  "parser-front-matter": "^1.6.4",
+  
+    
+  "pascalcase": "^0.1.1",
+  
+    
+  "path-browserify": "^1.0.1",
+  
+    
+  "path-dirname": "^1.0.2",
+  
+    
+  "path-exists": "^4.0.0",
+  
+    
+  "path-is-absolute": "^1.0.1",
+  
+    
+  "path-key": "^3.1.1",
+  
+    
+  "path-parse": "^1.0.7",
+  
+    
+  "path-to-regexp": "^1.9.0",
+  
+    
+  "picocolors": "^1.1.1",
+  
+    
+  "picomatch": "^4.0.3",
+  
+    
+  "pkg-store": "^0.2.2",
+  
+    
+  "player.style": "^0.3.1",
+  
+    
+  "postcss": "^8.5.6",
+  
+    
+  "prelude-ls": "^1.2.1",
+  
+    
+  "preserve": "^0.2.0",
+  
+    
+  "pretty-time": "^0.2.0",
+  
+    
+  "process-nextick-args": "^2.0.1",
+  
+    
+  "project-name": "^0.2.6",
+  
+    
+  "prop-types": "^15.8.1",
+  
+    
+  "punycode": "^2.3.1",
+  
+    
+  "question-cache": "^0.1.3",
+  
+    
+  "question-store": "^0.8.8",
+  
+    
+  "randomatic": "^3.1.1",
+  
+    
+  "react": "^19.2.4",
+  
+    
+  "react-dom": "^19.2.4",
+  
+    
+  "react-hot-toast": "^2.6.0",
+  
+    
+  "react-is": "^16.13.1",
+  
+    
+  "react-player": "^3.4.0",
+  
+    
+  "react-refresh": "^0.18.0",
+  
+    
+  "react-router": "^7.13.0",
+  
+    
+  "react-router-dom": "^7.13.1",
+  
+    
+  "read-file": "^0.2.0",
+  
+    
+  "readable-stream": "^2.3.8",
+  
+    
+  "readline2": "^1.0.1",
+  
+    
+  "reduce-object": "^0.1.3",
+  
+    
+  "regex-cache": "^0.4.4",
+  
+    
+  "relative": "^3.0.2",
+  
+    
+  "remote-origin-url": "^0.5.3",
+  
+    
+  "remove-trailing-separator": "^1.1.0",
+  
+    
+  "repeat-element": "^1.1.4",
+  
+    
+  "repeat-string": "^1.6.1",
+  
+    
+  "replace-ext": "^0.0.1",
+  
+    
+  "repo-utils": "^0.2.1",
+  
+    
+  "resolve": "^1.22.11",
+  
+    
+  "resolve-dir": "^0.1.1",
+  
+    
+  "resolve-file": "^0.2.2",
+  
+    
+  "resolve-from": "^4.0.0",
+  
+    
+  "resolve-glob": "^1.0.0",
+  
+    
+  "restore-cursor": "^1.0.1",
+  
+    
+  "rethrow": "^0.2.3",
+  
+    
+  "right-align": "^0.1.3",
+  
+    
+  "rimraf": "^2.7.1",
+  
+    
+  "rollup": "^4.58.0",
+  
+    
+  "run-async": "^0.1.0",
+  
+    
+  "rx-lite": "^4.0.8",
+  
+    
+  "safe-buffer": "^5.1.2",
+  
+    
+  "sax": "^1.2.1",
+  
+    
+  "scheduler": "^0.27.0",
+  
+    
+  "semver": "^6.3.1",
+  
+    
+  "set-blocking": "^2.0.0",
+  
+    
+  "set-cookie-parser": "^2.7.2",
+  
+    
+  "set-getter": "^0.1.1",
+  
+    
+  "set-value": "^2.0.1",
+  
+    
+  "shallow-clone": "^0.1.2",
+  
+    
+  "shebang-command": "^2.0.0",
+  
+    
+  "shebang-regex": "^3.0.0",
+  
+    
+  "sort-object-arrays": "^0.1.1",
+  
+    
+  "source-map-js": "^1.2.1",
+  
+    
+  "split-string": "^3.1.0",
+  
+    
+  "spotify-audio-element": "^1.0.4",
+  
+    
+  "sprintf-js": "^1.0.3",
+  
+    
+  "src-stream": "^0.1.1",
+  
+    
+  "static-extend": "^0.1.2",
+  
+    
+  "std-env": "^3.10.0",
+  
+    
+  "stream-combiner": "^0.2.2",
+  
+    
+  "stream-exhaust": "^1.0.2",
+  
+    
+  "stream-shift": "^1.0.3",
+  
+    
+  "string_decoder": "^1.1.1",
+  
+    
+  "stringify-author": "^0.1.3",
+  
+    
+  "strip-ansi": "^3.0.1",
+  
+    
+  "strip-bom": "^2.0.0",
+  
+    
+  "strip-bom-buffer": "^0.1.1",
+  
+    
+  "strip-bom-stream": "^1.0.0",
+  
+    
+  "strip-bom-string": "^1.0.0",
+  
+    
+  "strip-color": "^0.1.0",
+  
+    
+  "strip-json-comments": "^3.1.1",
+  
+    
+  "success-symbol": "^0.1.0",
+  
+    
+  "super-media-element": "^1.4.2",
+  
+    
+  "supports-color": "^7.2.0",
+  
+    
+  "supports-preserve-symlinks-flag": "^1.0.0",
+  
+    
+  "swr": "^2.3.4",
+  
+    
+  "tableize-object": "^0.1.0",
+  
+    
+  "tailwindcss": "^4.2.1",
+  
+    
+  "tapable": "^2.3.0",
+  
+    
+  "template-error": "^0.1.2",
+  
+    
+  "templates": "^0.13.7",
+  
+    
+  "text-table": "^0.2.0",
+  
+    
+  "through": "^2.3.8",
+  
+    
+  "through2": "^2.0.5",
+  
+    
+  "through2-filter": "^2.0.0",
+  
+    
+  "tiktok-video-element": "^0.1.2",
+  
+    
+  "time-diff": "^0.3.1",
+  
+    
+  "time-stamp": "^1.1.0",
+  
+    
+  "tinyglobby": "^0.2.15",
+  
+    
+  "to-absolute-glob": "^0.1.1",
+  
+    
+  "to-choices": "^0.2.0",
+  
+    
+  "to-file": "^0.2.0",
+  
+    
+  "to-object-path": "^0.3.0",
+  
+    
+  "trim-leading-lines": "^0.1.1",
+  
+    
+  "tslib": "^2.8.1",
+  
+    
+  "twitch-video-element": "^0.1.6",
+  
+    
+  "type-check": "^0.4.0",
+  
+    
+  "ua-parser-js": "^1.0.41",
+  
+    
+  "unc-path-regex": "^0.1.2",
+  
+    
+  "union-value": "^1.0.1",
+  
+    
+  "unique-stream": "^2.4.0",
+  
+    
+  "unset-value": "^1.0.0",
+  
+    
+  "update": "^0.4.2",
+  
+    
+  "update-browserslist-db": "^1.2.3",
+  
+    
+  "upper-case": "^1.1.3",
+  
+    
+  "uri-js": "^4.4.1",
+  
+    
+  "use": "^1.1.2",
+  
+    
+  "use-sync-external-store": "^1.6.0",
+  
+    
+  "util-deprecate": "^1.0.2",
+  
+    
+  "vali-date": "^1.0.0",
+  
+    
+  "vimeo-video-element": "^1.7.0",
+  
+    
+  "vinyl": "^1.2.0",
+  
+    
+  "vinyl-fs": "^4.0.2",
+  
+    
+  "vinyl-item": "^0.1.0",
+  
+    
+  "vinyl-view": "^0.1.2",
+  
+    
+  "vite": "^7.3.1",
+  
+    
+  "warning-symbol": "^0.1.0",
+  
+    
+  "weakmap-polyfill": "^2.0.4",
+  
+    
+  "which": "^2.0.2",
+  
+    
+  "wistia-video-element": "^1.3.6",
+  
+    
+  "word-wrap": "^1.2.5",
+  
+    
+  "wrappy": "^1.0.2",
+  
+    
+  "write": "^0.2.1",
+  
+    
+  "write-json": "^0.2.2",
+  
+    
+  "xtend": "^4.0.2",
+  
+    
+  "yallist": "^3.1.1",
+  
+    
+  "yargs-parser": "^2.4.1",
+  
+    
+  "yocto-queue": "^0.1.0",
+  
+    
+  "youtube-video-element": "^1.9.0",
+  
+    
+  "zod": "^4.3.6",
+  
+    
+  "zod-validation-error": "^4.0.2"
+  
+  },
+  
+  "scripts": {
+  
+    
+  "dev": "vite",
+  
+    
+  "build": "vite build",
+  
+    
+  "preview": "vite preview"
+  
+  },
+  
+  "keywords": [],
+  
+  "author": "",
+  
+  "license": "ISC",
+  
+  "devDependencies": {
+  
+    
+  "@vitejs/plugin-react": "^5.1.4",
+  
+    
+  "nodemon": "^3.1.14"
+  
+  }
+}
